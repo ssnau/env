@@ -5,6 +5,7 @@ payload:
   - DOMAIN-SUFFIX,gstatic.com
   - DOMAIN-SUFFIX,googleadservices.com
   - DOMAIN-SUFFIX,googletagmanager.com
+  # claude start
   - DOMAIN-SUFFIX,claude.ai
   - DOMAIN-SUFFIX,anthropic.com
   - DOMAIN-SUFFIX,claude.com
@@ -19,3 +20,31 @@ payload:
   - DOMAIN,us.sentry.io
   - DOMAIN,fcmtoken.googleapis.com
   - DOMAIN-SUFFIX,siftscience.com
+ # claude end
+ # tiktok start 
+  - DOMAIN-SUFFIX,tiktok.com
+ # - DOMAIN-SUFFIX,douyin.com
+  - DOMAIN-SUFFIX,douyinpic.com
+ # - DOMAIN-SUFFIX,bytecdn.cn
+  - DOMAIN-SUFFIX,byted.org
+  - DOMAIN-SUFFIX,bytedanceapi.com
+  - DOMAIN-SUFFIX,byteoversea.com
+  - DOMAIN-SUFFIX,byteoversea.net
+  - DOMAIN-SUFFIX,ibytedtos.com
+  - DOMAIN-SUFFIX,ibyteimg.com
+  - DOMAIN-SUFFIX,isnssdk.com
+  - DOMAIN-SUFFIX,muscdn.com
+ # - DOMAIN-SUFFIX,musemuse.cn
+  - DOMAIN-SUFFIX,musical.ly
+  - DOMAIN-SUFFIX,sgsnssdk.com
+  - DOMAIN-SUFFIX,tiktokcdn-in.com
+  - DOMAIN-SUFFIX,tiktokv.com
+  - DOMAIN-SUFFIX,tiktokcdn.com
+  - DOMAIN-SUFFIX,ttoversea.net
+  - DOMAIN-SUFFIX,worldfcdn.com
+  - DOMAIN-SUFFIX,wsdvs.com
+  - DOMAIN-SUFFIX,byteoversea.com
+  - DOMAIN-SUFFIX,ipstatp.com
+  - DOMAIN-SUFFIX,tik-tokapi.com
+  - DOMAIN-KEYWORD,tiktokcdn
+ # tiktok end 
